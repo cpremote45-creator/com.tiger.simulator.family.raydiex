@@ -1,6 +1,13 @@
 {
   "apps": [
     {
+      "name": "Fashion Queen",
+      "packageName": "com.mm.wedding.salon.bridal.makeup.girls.games",
+      "targetAsin": "B07FLD5PS4",
+      "storeUrl": "https://www.amazon.com/Beauty-Dress-Lucky-Runner-Change/dp/B07FLD5PS4",
+      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1794827410/V2.mp4"
+    },
+    {
       "name": "Slayer Game Argon",
       "packageName": "com.school.item.vehicle.factory.argon",
       "targetAsin": "B0GMXW4Q97",
@@ -15,18 +22,11 @@
       "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1794827410/V2.mp4"
     },
     {
-      "name": "Bike Wheelie",
-      "packageName": "com.bike.wheeling.racing.master.dts",
-      "targetAsin": "B0GMJNQHKY",
-      "storeUrl": "https://www.amazon.com/Bike-Wheelie-Stunt-Rider-Extreme/dp/B0GMJNQHKY",
-      "rewardedVideoURL": "https://files.catbox.moe/kqeb9s.mp4"
-    },
-    {
-      "name": "Fashion Queen",
-      "packageName": "com.mm.wedding.salon.bridal.makeup.girls.games",
-      "targetAsin": "B07FLD5PS4",
-      "storeUrl": "https://www.amazon.com/Beauty-Dress-Lucky-Runner-Change/dp/B07FLD5PS4",
-      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1794827410/V2.mp4"
+      "name": "Slayer Game Argon",
+      "packageName": "com.school.item.vehicle.factory.argon",
+      "targetAsin": "B0GMXW4Q97",
+      "storeUrl": "https://www.amazon.com/Builder-Stunt-Racing-School-Kids/dp/B0GMXW4Q97",
+      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1795523688/Shadow_Slayer_V3.mp4"
     },
     {
       "name": "Worm Clash",
@@ -48,20 +48,6 @@
       "targetAsin": "B0GJ3BDYQ5",
       "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
       "rewardedVideoURL": "https://files.catbox.moe/pqcn0e.mp4"
-    },
-    {
-      "name": "Car Driving Simulator OL",
-      "packageName": "com.dts.car.driving.simulator",
-      "targetAsin": "B0GFNKG9XL",
-      "storeUrl": "https://www.amazon.com/OL-Games-Driving-Simulator-Game/dp/B0GFNKG9XL",
-      "rewardedVideoURL": "https://files.catbox.moe/6bmh8p.mp4"
-    },
-     {
-      "name": "Worm Clash",
-      "packageName": "com.worm.snake.clah.mm",
-      "targetAsin": "B0GYPZJ4R2",
-      "storeUrl": "https://www.amazon.com/Clash-Battle-Arena-Survive-Ultimate/dp/B0GYPZJ4R2",
-      "rewardedVideoURL": "https://files.catbox.moe/zms12c.mp4"
-    }    
+    }
   ]
 }
